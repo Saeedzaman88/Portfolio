@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saeed Zaman, AFC and ITS Engineer</title>
+
+  <!-- All styles: fonts, layout, components, responsive rules -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="pg">
+  <!-- ========================================================================== -->
+  <!-- HEADER / STICKY NAVBAR -->
+  <!-- ========================================================================== -->
+  <header class="hd">
+    <div class="hi">
+      <a class="br" href="#top">Saeed Zaman</a>
+      <nav id="siteNav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#network">Network</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="burger" id="navBtn" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+  <!-- ========================================================================== -->
+  <!-- MAIN CONTENT -->
+  <!-- ========================================================================== -->
+  <main id="top">
+  <!-- ===== HERO ===== -->
+    <section class="w hero" style="padding-top:64px">
+      <p class="lbl">AFC and ITS Engineer, BRT Peshawar</p>
+      <h1 style="font-size:64px;line-height:1.05;margin-bottom:20px">Fare collection and transport systems that keep
+      a city moving</h1>
+      <p class="lead">I support the 30-station BRT Peshawar network: fare gates, ticket vending machines, validators,
+      CCTV and AVL/GPS, from commissioning through Level 1 and Level 2 support and SLA-driven incident resolution.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn" href="Saeed_Zaman_CV.pdf">Download CV</a>
+        <a class="btn o" href="#contact">Get in touch</a>
+      </div>
+    </section>
+  <!-- ===== NETWORK OVERVIEW (skills legend + line map) ===== -->
+    <section class="w" id="network">
+      <p class="lbl">Network</p>
+      <h2>Network Overview</h2>
+      <p class="lead">Five lines, one network. Each line is a discipline, each stop is a system or project, and the
+      legend doubles as the map key: hover a line to trace it on the map, hover a stop for the project, role and year.</p>
+      <div class="nw">
+  <!-- ----- legend: one key per line (edit the line name / description here) ----- -->
+        <div class="nw-legend" aria-label="Network legend">
+          <a class="nw-key" style="--c:#0072B2" href="#line-a" data-line="A">
+            <span class="nw-key-t">
+              <span class="nw-badge" style="background:#0072B2;color:#fff">A</span>
+              <span class="nw-key-n">AFC Systems</span>
+            </span>
+            <span class="nw-key-d">Fare gate and TVM support and commissioning, bus validator application logic, Route
+            Transfer Case logic, smart card lifecycle, fare tables and distance-based matrices, POS handhelds, AFC
+            back office</span>
+          </a>
+          <a class="nw-key" style="--c:#CC79A7" href="#line-b" data-line="B">
+            <span class="nw-key-t">
+              <span class="nw-badge" style="background:#CC79A7;color:#14181F">B</span>
+              <span class="nw-key-n">Operations and Field</span>
+            </span>
+            <span class="nw-key-d">L1 and L2 support with site visits, incident management and SLA compliance, commissioning
+            and acceptance testing, preventive and corrective maintenance, vendor and operator coordination</span>
+          </a>
+          <a class="nw-key" style="--c:#E69F00" href="#line-c" data-line="C">
+            <span class="nw-key-t">
+              <span class="nw-badge" style="background:#E69F00;color:#14181F">C</span>
+              <span class="nw-key-n">Intelligent Transportation Systems</span>
+            </span>
+            <span class="nw-key-d">AVL and GPS live fleet monitoring, VLU and onboard ITS, CAN bus data analysis,
+            line files and KMZ route mapping, GTFS, passenger information, OCC and FMS support</span>
+          </a>
+          <a class="nw-key" style="--c:#009E73" href="#line-d" data-line="D">
+            <span class="nw-key-t">
+              <span class="nw-badge" style="background:#009E73;color:#14181F">D</span>
+              <span class="nw-key-n">Research and Projects</span>
+            </span>
+            <span class="nw-key-d">IoV accident detection and localization, visitor counting with automatic lighting
+            control, Excel VBA school management system</span>
+          </a>
+          <a class="nw-key" style="--c:#D55E00" href="#line-e" data-line="E">
+            <span class="nw-key-t">
+              <span class="nw-badge" style="background:#D55E00;color:#14181F">E</span>
+              <span class="nw-key-n">Data and Tools</span>
+            </span>
+            <span class="nw-key-d">Power BI dashboards, advanced Excel and VBA, KPI monitoring, IP networking, C++
+            and Arduino, LaTeX, SOPs and manuals</span>
+          </a>
+        </div>
+        <div class="nw-map">
+  <!-- ----- desktop line map (SVG) ----- -->
+          <div class="network-map network-map--desktop nw-desk">
+            <svg viewBox="0 0 1000 760" role="group" aria-label="Transit map of five lines: A AFC Systems, B Operations and Field, C Intelligent Transportation Systems, D Research and Projects, E Data and Tools. Interchanges: Masar remote project joins A and B, device validation joins B and C, accident detection joins C and D, school management system joins D and E. Hover or focus a stop for its project detail." font-family="Inter,sans-serif">
+              <g class="nw-line" id="line-a" data-nw-line="A">
+                <line class="nw-track" data-line="A" x1="100" y1="86" x2="860" y2="86" stroke="#0072B2" stroke-width="10" stroke-linecap="round"></line>
+                <circle data-line="A" cx="60" cy="86" r="20" fill="#0072B2"></circle>
+                <text data-line="A" x="60" y="93" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">A</text>
+                <a class="nw-line-link" href="#services" aria-label="AFC Systems, view services"><text data-line="A" x="100" y="59" font-size="15" font-weight="700" fill="#14181F">AFC
+                Systems</text></a>
+                <circle cx="130" cy="86" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="A" data-title="Fare Gates" data-role="L1 and L2 support, commissioning" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="Fare Gates. L1 and L2 support, commissioning. 2023 to present."></circle>
+                <text data-line="A" x="130" y="125" text-anchor="middle" font-size="14" fill="#14181F">Fare Gates</text>
+                <circle cx="270" cy="86" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="A" data-title="TVMs" data-role="OS-level troubleshooting, commissioning" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="TVMs. OS-level troubleshooting, commissioning. 2024 to present."></circle>
+                <text data-line="A" x="270" y="125" text-anchor="middle" font-size="14" fill="#14181F">TVMs</text>
+                <circle cx="410" cy="86" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="A" data-title="Bus Validators" data-role="Application logic, check-in and check-out" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Bus Validators. Application logic, check-in and check-out. 2024 to present."></circle>
+                <text data-line="A" x="410" y="125" text-anchor="middle" font-size="14" fill="#14181F">Bus Validators</text>
+                <circle cx="550" cy="86" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="A" data-title="POS Handhelds" data-role="Handheld fare device support" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="POS Handhelds. Handheld fare device support. 2024 to present."></circle>
+                <text data-line="A" x="550" y="125" text-anchor="middle" font-size="14" fill="#14181F">POS Handhelds</text>
+                <circle cx="690" cy="86" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="A" data-title="Fare Tables" data-role="Distance-based fare matrix development" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Fare Tables. Distance-based fare matrix development. 2024 to present."></circle>
+                <text data-line="A" x="690" y="125" text-anchor="middle" font-size="14" fill="#14181F">Fare Tables</text>
+              </g>
+              <g class="nw-line" id="line-b" data-nw-line="B">
+                <line class="nw-track" data-line="B" x1="100" y1="233" x2="860" y2="233" stroke="#CC79A7" stroke-width="10" stroke-linecap="round"></line>
+                <circle data-line="B" cx="60" cy="233" r="20" fill="#CC79A7"></circle>
+                <text data-line="B" x="60" y="240" text-anchor="middle" font-size="18" font-weight="700" fill="#14181F">B</text>
+                <a class="nw-line-link" href="#services" aria-label="Operations and Field, view services"><text data-line="B" x="100" y="206" font-size="15" font-weight="700" fill="#14181F">Operations
+                and Field</text></a>
+                <circle cx="130" cy="233" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="B" data-title="L1 and L2 Support" data-role="Support with site visits and tickets" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="L1 and L2 Support. Support with site visits and tickets. 2023 to present."></circle>
+                <text data-line="B" x="130" y="272" text-anchor="middle" font-size="14" fill="#14181F">L1 and L2 Support</text>
+                <circle cx="270" cy="233" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="B" data-title="Incident Management" data-role="Tracking, escalation, SLA compliance" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="Incident Management. Tracking, escalation, SLA compliance. 2023 to present."></circle>
+                <text data-line="B" x="270" y="272" text-anchor="middle" font-size="14" fill="#14181F">Incident Management</text>
+                <circle cx="410" cy="233" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="B" data-title="Commissioning" data-role="Acceptance testing, readiness checks" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Commissioning. Acceptance testing, readiness checks. 2024 to present."></circle>
+                <text data-line="B" x="410" y="272" text-anchor="middle" font-size="14" fill="#14181F">Commissioning</text>
+              </g>
+              <g class="nw-line" id="line-c" data-nw-line="C">
+                <line class="nw-track" data-line="C" x1="100" y1="380" x2="860" y2="380" stroke="#E69F00" stroke-width="10" stroke-linecap="round"></line>
+                <circle data-line="C" cx="60" cy="380" r="20" fill="#E69F00"></circle>
+                <text data-line="C" x="60" y="387" text-anchor="middle" font-size="18" font-weight="700" fill="#14181F">C</text>
+                <a class="nw-line-link" href="#services" aria-label="Intelligent Transportation Systems, view services"><text data-line="C" x="100" y="353" font-size="15" font-weight="700" fill="#14181F">Intelligent
+                Transportation Systems</text></a>
+                <circle cx="130" cy="380" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="C" data-title="AVL" data-role="Live fleet monitoring, line modes" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="AVL. Live fleet monitoring, line modes. 2023 to present."></circle>
+                <text data-line="C" x="130" y="419" text-anchor="middle" font-size="14" fill="#14181F">AVL</text>
+                <circle cx="270" cy="380" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="C" data-title="GPS and VLU" data-role="Onboard ITS equipment, CAN bus data" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="GPS and VLU. Onboard ITS equipment, CAN bus data. 2023 to present."></circle>
+                <text data-line="C" x="270" y="419" text-anchor="middle" font-size="14" fill="#14181F">GPS and VLU</text>
+                <circle cx="410" cy="380" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="C" data-title="CCTV" data-role="Monitoring and diagnostics" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="CCTV. Monitoring and diagnostics. 2023 to present."></circle>
+                <text data-line="C" x="410" y="419" text-anchor="middle" font-size="14" fill="#14181F">CCTV</text>
+                <circle cx="690" cy="380" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="C" data-title="OCC Support" data-role="Line mode monitoring, escalation" data-year="2023 to present" data-link="#services" tabindex="0" role="button" aria-label="OCC Support. Line mode monitoring, escalation. 2023 to present."></circle>
+                <text data-line="C" x="690" y="419" text-anchor="middle" font-size="14" fill="#14181F">OCC Support</text>
+              </g>
+              <g class="nw-line" id="line-d" data-nw-line="D">
+                <line class="nw-track" data-line="D" x1="100" y1="527" x2="860" y2="527" stroke="#009E73" stroke-width="10" stroke-linecap="round"></line>
+                <circle data-line="D" cx="60" cy="527" r="20" fill="#009E73"></circle>
+                <text data-line="D" x="60" y="534" text-anchor="middle" font-size="18" font-weight="700" fill="#14181F">D</text>
+                <a class="nw-line-link" href="#services" aria-label="Research and Projects, view services"><text data-line="D" x="100" y="500" font-size="15" font-weight="700" fill="#14181F">Research
+                and Projects</text></a>
+                <circle cx="130" cy="527" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="D" data-title="Visitor Counting" data-role="IoT sensor project, automatic lighting" data-year="2023" data-link="#projects" tabindex="0" role="button" aria-label="Visitor Counting. IoT sensor project, automatic lighting. 2023."></circle>
+                <text data-line="D" x="130" y="566" text-anchor="middle" font-size="14" fill="#14181F">Visitor Counting</text>
+              </g>
+              <g class="nw-line" id="line-e" data-nw-line="E">
+                <line class="nw-track" data-line="E" x1="100" y1="674" x2="730" y2="674" stroke="#D55E00" stroke-width="10" stroke-linecap="round"></line>
+                <circle data-line="E" cx="60" cy="674" r="20" fill="#D55E00"></circle>
+                <text data-line="E" x="60" y="682" text-anchor="middle" font-size="18" font-weight="700" fill="#14181F">E</text>
+                <a class="nw-line-link" href="#services" aria-label="Data and Tools, view services"><text data-line="E" x="100" y="647" font-size="15" font-weight="700" fill="#14181F">Data
+                and Tools</text></a>
+                <circle cx="130" cy="674" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="E" data-title="Excel Reporting" data-role="Operational reports, VBA tools" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="Excel Reporting. Operational reports, VBA tools. 2023 to present."></circle>
+                <text data-line="E" x="130" y="713" text-anchor="middle" font-size="14" fill="#14181F">Excel Reporting</text>
+                <circle cx="270" cy="674" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="E" data-title="Power BI" data-role="Dashboards for operational KPIs" data-year="2024 to present" data-link="#services" tabindex="0" role="button" aria-label="Power BI. Dashboards for operational KPIs. 2024 to present."></circle>
+                <text data-line="E" x="270" y="713" text-anchor="middle" font-size="14" fill="#14181F">Power BI</text>
+                <circle cx="410" cy="674" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="E" data-title="KPI Monitoring" data-role="Performance tracking, trend analysis" data-year="2024 to present" data-link="#services" tabindex="0" role="button" aria-label="KPI Monitoring. Performance tracking, trend analysis. 2024 to present."></circle>
+                <text data-line="E" x="410" y="713" text-anchor="middle" font-size="14" fill="#14181F">KPI Monitoring</text>
+                <circle cx="700" cy="674" r="9" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot" data-line="E" data-title="Route Data (KMZ)" data-role="Line files and KMZ route mappings" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Route Data (KMZ). Line files and KMZ route mappings. 2024 to present."></circle>
+                <text data-line="E" x="700" y="713" text-anchor="middle" font-size="14" fill="#14181F">Route Data
+                (KMZ)</text>
+              </g>
+              <rect x="820" y="74" width="20" height="172" rx="10" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot nw-ix" data-line="A B" data-title="Masar remote project" data-role="Remote system flow validation, KSA" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Masar remote project. Remote system flow validation, KSA. 2024 to present."></rect>
+              <text data-line="A B" x="810" y="165" text-anchor="end" font-size="14" font-weight="700" fill="#14181F">Masar
+              remote project</text>
+              <rect x="540" y="221" width="20" height="172" rx="10" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot nw-ix" data-line="B C" data-title="Device validation" data-role="Configuration checks, readiness" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Device validation. Configuration checks, readiness. 2024 to present."></rect>
+              <text data-line="B C" x="570" y="313" text-anchor="start" font-size="14" font-weight="700" fill="#14181F">Device
+              validation</text>
+              <rect x="820" y="368" width="20" height="172" rx="10" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot nw-ix" data-line="C D" data-title="Accident detection (IoV)" data-role="Final year project, published paper" data-year="2022" data-link="https://thesesjournal.com/index.php/1/article/view/1542/1165" tabindex="0" role="button" aria-label="Accident detection (IoV). Final year project, published paper. 2022."></rect>
+              <text data-line="C D" x="810" y="460" text-anchor="end" font-size="14" font-weight="700" fill="#14181F">Accident
+              detection (IoV)</text>
+              <rect x="550" y="515" width="20" height="172" rx="10" fill="#fff" stroke="#14181F" stroke-width="3" class="nw-dot nw-ix" data-line="D E" data-title="School Management System" data-role="Excel VBA system, attendance and fees" data-year="2023" data-link="#projects" tabindex="0" role="button" aria-label="School Management System. Excel VBA system, attendance and fees. 2023."></rect>
+              <text data-line="D E" x="580" y="607" text-anchor="start" font-size="14" font-weight="700" fill="#14181F">School
+              Management System</text>
+              <p class="nw-note">Hover or focus any stop for its project detail. Pill-shaped stops are interchanges
+              between two lines.</p>
+            </svg>
+          </div>
+  <!-- ----- mobile route (stacked, shown at 768px and below) ----- -->
+          <div class="network-map network-map--mobile">
+            <p class="vr-hint">Tap a station for its project detail, tap it again to open.</p>
+            <div class="vr">
+              <div class="vr-line" data-nw-line="A" style="--c:#0072B2">
+                <div class="vr-head" data-line="A">
+                  <span class="nw-badge" style="background:#0072B2;color:#fff">A</span>
+                  <a class="vr-name" href="#services" aria-label="AFC Systems, view services">AFC Systems</a>
+                </div>
+                <p class="vr-skills">Fare gate and TVM support and commissioning, bus validator application logic,
+                Route Transfer Case logic, smart card lifecycle, fare tables and distance-based matrices, POS handhelds,
+                AFC back office</p>
+                <div class="vr-rows">
+                  <div class="vr-row" data-line="A" style="--c:#0072B2;--r1:25%;--r2:96%;--xo:96%" data-out>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot" data-line="A" data-title="Fare Gates" data-role="L1 and L2 support, commissioning" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="Fare Gates. L1 and L2 support, commissioning. 2023 to present." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">Fare Gates</span>
+                    <button type="button" class="nw-dot" data-line="A" data-title="TVMs" data-role="OS-level troubleshooting, commissioning" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="TVMs. OS-level troubleshooting, commissioning. 2024 to present." style="--x:75%"></button>
+                    <span class="vr-lab" style="--x:75%">TVMs</span>
+                  </div>
+                  <div class="vr-row" data-line="A" style="--c:#0072B2;--r1:4%;--r2:96%;--xi:96%;--xo:4%" data-in data-out>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot" data-line="A" data-title="Bus Validators" data-role="Application logic, check-in and check-out" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Bus Validators. Application logic, check-in and check-out. 2024 to present." style="--x:75%"></button>
+                    <span class="vr-lab" style="--x:75%">Bus Validators</span>
+                    <button type="button" class="nw-dot" data-line="A" data-title="POS Handhelds" data-role="Handheld fare device support" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="POS Handhelds. Handheld fare device support. 2024 to present." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">POS Handhelds</span>
+                  </div>
+                  <div class="vr-row" data-line="A" style="--c:#0072B2;--r1:4%;--r2:75%;--xi:4%" data-in data-ix>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot" data-line="A" data-title="Fare Tables" data-role="Distance-based fare matrix development" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Fare Tables. Distance-based fare matrix development. 2024 to present." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">Fare Tables</span>
+                    <button type="button" class="nw-dot nw-ix" data-line="A B" data-title="Masar remote project" data-role="Remote system flow validation, KSA" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Masar remote project. Remote system flow validation, KSA. 2024 to present." style="--x:75%"></button>
+                    <span class="vr-lab" style="--x:75%">Masar remote project<span class="vr-sub">Interchange with
+                    line B</span></span>
+                  </div>
+                </div>
+              </div>
+              <div class="vr-line" data-nw-line="B" style="--c:#CC79A7">
+                <div class="vr-head" data-line="B">
+                  <span class="nw-badge" style="background:#CC79A7;color:#14181F">B</span>
+                  <a class="vr-name" href="#services" aria-label="Operations and Field, view services">Operations
+                  and Field</a>
+                </div>
+                <p class="vr-skills">L1 and L2 support with site visits, incident management and SLA compliance, commissioning
+                and acceptance testing, preventive and corrective maintenance, vendor and operator coordination</p>
+                <div class="vr-rows">
+                  <div class="vr-row" data-line="B" style="--c:#CC79A7;--r1:25%;--r2:96%;--xo:96%" data-out>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot" data-line="B" data-title="L1 and L2 Support" data-role="Support with site visits and tickets" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="L1 and L2 Support. Support with site visits and tickets. 2023 to present." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">L1 and L2 Support</span>
+                    <button type="button" class="nw-dot" data-line="B" data-title="Incident Management" data-role="Tracking, escalation, SLA compliance" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="Incident Management. Tracking, escalation, SLA compliance. 2023 to present." style="--x:75%"></button>
+                    <span class="vr-lab" style="--x:75%">Incident Management</span>
+                  </div>
+                  <div class="vr-row" data-line="B" style="--c:#CC79A7;--r1:25%;--r2:96%;--xi:96%" data-in data-ix>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot" data-line="B" data-title="Commissioning" data-role="Acceptance testing, readiness checks" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Commissioning. Acceptance testing, readiness checks. 2024 to present." style="--x:75%"></button>
+                    <span class="vr-lab" style="--x:75%">Commissioning</span>
+                    <button type="button" class="nw-dot nw-ix" data-line="B C" data-title="Device validation" data-role="Configuration checks, readiness" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Device validation. Configuration checks, readiness. 2024 to present." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">Device validation<span class="vr-sub">Interchange with line
+                    C</span></span>
+                  </div>
+                </div>
+              </div>
+              <div class="vr-line" data-nw-line="C" style="--c:#E69F00">
+                <div class="vr-head" data-line="C">
+                  <span class="nw-badge" style="background:#E69F00;color:#14181F">C</span>
+                  <a class="vr-name" href="#services" aria-label="Intelligent Transportation Systems, view services">Intelligent
+                  Transportation Systems</a>
+                </div>
+                <p class="vr-skills">AVL and GPS live fleet monitoring, VLU and onboard ITS, CAN bus data analysis,
+                line files and KMZ route mapping, GTFS, passenger information, OCC and FMS support</p>
+                <div class="vr-rows">
+                  <div class="vr-row" data-line="C" style="--c:#E69F00;--r1:25%;--r2:96%;--xo:96%" data-out>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot" data-line="C" data-title="AVL" data-role="Live fleet monitoring, line modes" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="AVL. Live fleet monitoring, line modes. 2023 to present." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">AVL</span>
+                    <button type="button" class="nw-dot" data-line="C" data-title="GPS and VLU" data-role="Onboard ITS equipment, CAN bus data" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="GPS and VLU. Onboard ITS equipment, CAN bus data. 2023 to present." style="--x:75%"></button>
+                    <span class="vr-lab" style="--x:75%">GPS and VLU</span>
+                  </div>
+                  <div class="vr-row" data-line="C" style="--c:#E69F00;--r1:4%;--r2:96%;--xi:96%;--xo:4%" data-in data-out>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot" data-line="C" data-title="CCTV" data-role="Monitoring and diagnostics" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="CCTV. Monitoring and diagnostics. 2023 to present." style="--x:75%"></button>
+                    <span class="vr-lab" style="--x:75%">CCTV</span>
+                    <button type="button" class="nw-dot" data-line="C" data-title="OCC Support" data-role="Line mode monitoring, escalation" data-year="2023 to present" data-link="#services" tabindex="0" role="button" aria-label="OCC Support. Line mode monitoring, escalation. 2023 to present." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">OCC Support</span>
+                  </div>
+                  <div class="vr-row" data-line="C" style="--c:#E69F00;--r1:4%;--r2:25%;--xi:4%" data-in data-ix>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot nw-ix" data-line="C D" data-title="Accident detection (IoV)" data-role="Final year project, published paper" data-year="2022" data-link="https://thesesjournal.com/index.php/1/article/view/1542/1165" tabindex="0" role="button" aria-label="Accident detection (IoV). Final year project, published paper. 2022." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">Accident detection (IoV)<span class="vr-sub">Interchange
+                    with line D</span></span>
+                  </div>
+                </div>
+              </div>
+              <div class="vr-line" data-nw-line="D" style="--c:#009E73">
+                <div class="vr-head" data-line="D">
+                  <span class="nw-badge" style="background:#009E73;color:#14181F">D</span>
+                  <a class="vr-name" href="#services" aria-label="Research and Projects, view services">Research and
+                  Projects</a>
+                </div>
+                <p class="vr-skills">IoV accident detection and localization, visitor counting with automatic lighting
+                control, Excel VBA school management system</p>
+                <div class="vr-rows">
+                  <div class="vr-row" data-line="D" style="--c:#009E73;--r1:25%;--r2:75%" data-ix>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot" data-line="D" data-title="Visitor Counting" data-role="IoT sensor project, automatic lighting" data-year="2023" data-link="#projects" tabindex="0" role="button" aria-label="Visitor Counting. IoT sensor project, automatic lighting. 2023." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">Visitor Counting</span>
+                    <button type="button" class="nw-dot nw-ix" data-line="D E" data-title="School Management System" data-role="Excel VBA system, attendance and fees" data-year="2023" data-link="#projects" tabindex="0" role="button" aria-label="School Management System. Excel VBA system, attendance and fees. 2023." style="--x:75%"></button>
+                    <span class="vr-lab" style="--x:75%">School Management System<span class="vr-sub">Interchange
+                    with line E</span></span>
+                  </div>
+                </div>
+              </div>
+              <div class="vr-line" data-nw-line="E" style="--c:#D55E00">
+                <div class="vr-head" data-line="E">
+                  <span class="nw-badge" style="background:#D55E00;color:#14181F">E</span>
+                  <a class="vr-name" href="#services" aria-label="Data and Tools, view services">Data and Tools</a>
+                </div>
+                <p class="vr-skills">Power BI dashboards, advanced Excel and VBA, KPI monitoring, IP networking, C++
+                and Arduino, LaTeX, SOPs and manuals</p>
+                <div class="vr-rows">
+                  <div class="vr-row" data-line="E" style="--c:#D55E00;--r1:25%;--r2:96%;--xo:96%" data-out>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot" data-line="E" data-title="Excel Reporting" data-role="Operational reports, VBA tools" data-year="2023 to present" data-link="#experience" tabindex="0" role="button" aria-label="Excel Reporting. Operational reports, VBA tools. 2023 to present." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">Excel Reporting</span>
+                    <button type="button" class="nw-dot" data-line="E" data-title="Power BI" data-role="Dashboard for operational KPIs" data-year="2024 to present" data-link="#services" tabindex="0" role="button" aria-label="Power BI. Dashboard for operational KPIs. 2024 to present." style="--x:75%"></button>
+                    <span class="vr-lab" style="--x:75%">Power BI</span>
+                  </div>
+                  <div class="vr-row" data-line="E" style="--c:#D55E00;--r1:25%;--r2:96%;--xi:96%" data-in>
+                    <span class="vr-rail"></span>
+                    <button type="button" class="nw-dot" data-line="E" data-title="KPI Monitoring" data-role="Performance tracking, trend analysis" data-year="2024 to present" data-link="#services" tabindex="0" role="button" aria-label="KPI Monitoring. Performance tracking, trend analysis. 2024 to present." style="--x:75%"></button>
+                    <span class="vr-lab" style="--x:75%">KPI Monitoring</span>
+                    <button type="button" class="nw-dot" data-line="E" data-title="Route Data (KMZ)" data-role="Line files and KMZ route mappings" data-year="2024 to present" data-link="#experience" tabindex="0" role="button" aria-label="Route Data (KMZ). Line files and KMZ route mappings. 2024 to present." style="--x:25%"></button>
+                    <span class="vr-lab" style="--x:25%">Route Data (KMZ)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="nw-tip" role="tooltip" aria-hidden="true">
+            <strong class="nw-tip-t"></strong>
+            <span class="nw-tip-r"></span>
+            <span class="nw-tip-y"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  <!-- ===== ABOUT ===== -->
+    <section class="w" id="about">
+      <p class="lbl">About</p>
+      <h2>Who runs the line</h2>
+      <div class="g2">
+        <div>
+          <p style="margin:0 0 16px;font-size:18px">I'm an AFC and ITS engineer supporting BRT Peshawar's 30-station
+          network: fare gates, TVMs, validators, CCTV and AVL/GPS across the system.</p>
+          <p style="margin:0 0 16px;color:#4A5260">My work runs from commissioning and integration testing through
+          to Level 1 and 2 support and SLA-driven incident resolution, usually with vendors, contractors and operations
+          teams working in parallel.</p>
+          <p style="margin:0;color:#4A5260">I also research IoV-based accident detection, applying sensor integration
+          and event detection to smart transport. I'm open to AFC, ITS and transit-technology roles in Pakistan and
+          internationally.</p>
+        </div>
+        <div class="cd" style="border-top-color:#0072B2">
+          <h3 style="margin-top:0">Quick facts</h3>
+          <div class="kv">
+            <span style="color:#4A5260">Role</span>
+            <strong style="text-align:right">AFC and ITS Engineer</strong>
+          </div>
+          <div class="kv">
+            <span style="color:#4A5260">Location</span>
+            <strong style="text-align:right">Swabi, Pakistan</strong>
+          </div>
+          <div class="kv">
+            <span style="color:#4A5260">Experience</span>
+            <strong style="text-align:right">More than 2 years in BRT AFC and ITS</strong>
+          </div>
+          <div class="kv">
+            <span style="color:#4A5260">Education</span>
+            <strong style="text-align:right">BS Telecom Engineering, BUITEMS Quetta</strong>
+          </div>
+          <div class="kv">
+            <span style="color:#4A5260">Certifications</span>
+            <strong style="text-align:right">Power BI, Computer Networking</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  <!-- ===== EXPERIENCE (career timetable) ===== -->
+    <section class="w" id="experience">
+      <p class="lbl">Experience</p>
+      <h2>Career timetable</h2>
+      <p class="lead">From university to TransPeshawar to LMKR, all on the BRT Peshawar network.</p>
+      <div class="tl">
+        <article class="tl-row" style="--ln:#0072B2">
+          <div class="tl-when">
+            <span class="tl-yr">January 2024</span>
+            <span class="tl-dur">to present</span>
+          </div>
+          <div class="tl-rail">
+            <span class="tl-dot" style="background:#0072B2"></span>
+          </div>
+          <div class="tl-body">
+            <h3>AFC Support Engineer</h3>
+            <p class="sb">LMKR, Peshawar, Pakistan</p>
+            <ul class="tl-list">
+              <li>
+                Provide Level 1 and Level 2 technical support for AFC and ITS systems across the BRT Peshawar network,
+                ensuring reliable fare collection and system availability.
+              </li>
+              <li>
+                Support AFC and ITS site and equipment commissioning, including device validation, configuration checks
+                and operational readiness verification.
+              </li>
+              <li>
+                Monitor system performance, analyze incidents, and troubleshoot hardware, software and communication
+                issues to maintain high uptime.
+              </li>
+              <li>
+                Coordinate with operations teams, vendors, maintenance staff and IT teams to resolve issues and keep
+                daily operations running.
+              </li>
+              <li>
+                Support onsite AFC and ITS teams on an international transit project in Saudi Arabia through remote
+                coordination, system flow validation and issue analysis.
+              </li>
+              <li>
+                Prepare technical documentation: system flow documents, site commissioning records and operational
+                reference materials.
+              </li>
+              <li>
+                Develop and validate route data, including line files and KMZ route mappings, for system configuration
+                and planning.
+              </li>
+              <li>
+                Prepare operational reports and dashboards in Power BI and MS Excel for performance tracking and management
+                review.
+              </li>
+            </ul>
+          </div>
+        </article>
+        <article class="tl-row" style="--ln:#CC79A7">
+          <div class="tl-when">
+            <span class="tl-yr">June 2023</span>
+            <span class="tl-dur">to December 2023</span>
+          </div>
+          <div class="tl-rail">
+            <span class="tl-dot" style="background:#CC79A7"></span>
+          </div>
+          <div class="tl-body">
+            <h3>Intern Engineer</h3>
+            <p class="sb">TransPeshawar, Peshawar, Pakistan</p>
+            <ul class="tl-list">
+              <li>
+                Supported ITS, AFC, surveillance and operations teams in day-to-day public transport activities.
+              </li>
+              <li>
+                Assisted in troubleshooting ITS and AFC equipment issues to keep transit operations uninterrupted.
+              </li>
+              <li>
+                Analyzed operational data to identify trends and support service performance improvements.
+              </li>
+              <li>
+                Took part in inspections, maintenance activities and system checks for safety and operational compliance.
+              </li>
+            </ul>
+          </div>
+        </article>
+        <article class="tl-row" style="--ln:#E69F00">
+          <div class="tl-when">
+            <span class="tl-yr">2018 to 2022</span>
+            <span class="tl-dur">Education</span>
+          </div>
+          <div class="tl-rail">
+            <span class="tl-dot" style="background:#E69F00"></span>
+          </div>
+          <div class="tl-body">
+            <h3>BS in Telecom Engineering</h3>
+            <p class="sb">Balochistan University of Information Technology and Management Sciences, Quetta</p>
+            
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  <!-- ===== SERVICES (numbered index) ===== -->
+    <section class="w" id="services">
+      <div class="sv2-hd">
+        <div>
+          <p class="lbl">Services</p>
+          <h2>What I deliver</h2>
+        </div>
+        <p class="lead sv2-lead">Transit systems support, workflow automation and data analytics, delivered end to
+        end. Available for projects.</p>
+      </div>
+      <ol class="sv2">
+        <li class="sv2-i" style="--c:#0072B2">
+          <span class="sv2-n" aria-hidden="true">01</span>
+          <div class="sv2-b">
+            <h3>AFC Systems Support</h3>
+            <p class="sv2-d">L1 and L2 support and commissioning for fare collection devices across transit networks.</p>
+            <ul class="sv2-c">
+              <li>
+                Fare gate support, commissioning and validation
+              </li>
+              <li>
+                TVM troubleshooting: card modules, payment readers, cash injectors
+              </li>
+              <li>
+                Bus validator and station gate logic: check-in, check-out, penalties, trip indexing
+              </li>
+              <li>
+                Smart card lifecycle: issue, load, block, balance transfer
+              </li>
+              <li>
+                Fare table configuration and distance-based fare matrix development
+              </li>
+            </ul>
+          </div>
+          <a class="sv2-go svc-cta" data-svc="AFC Systems Support" href="https://mail.google.com/mail/?view=cm&fs=1&to=engr.saeedzaman88%40gmail.com&su=Service%20Inquiry%20-%20AFC%20Systems%20Support&body=Hi%20Saeed%2C%20I%20need%20help%20with%20AFC%20Systems%20Support." target="_blank" rel="noopener"><span>Request
+          this service</span><span class="sv2-a" aria-hidden="true">&rarr;</span></a>
+        </li>
+        <li class="sv2-i" style="--c:#E69F00">
+          <span class="sv2-n" aria-hidden="true">02</span>
+          <div class="sv2-b">
+            <h3>ITS and Field Operations</h3>
+            <p class="sv2-d">On-the-ground and remote support for intelligent transportation systems.</p>
+            <ul class="sv2-c">
+              <li>
+                AVL and GPS live fleet monitoring and fault troubleshooting
+              </li>
+              <li>
+                CCTV monitoring and diagnostics across station networks
+              </li>
+              <li>
+                Onboard equipment maintenance: VLU, routers, validators
+              </li>
+              <li>
+                OCC support, line mode monitoring and escalation
+              </li>
+              <li>
+                Incident management with SLA compliance tracking
+              </li>
+            </ul>
+          </div>
+          <a class="sv2-go svc-cta" data-svc="ITS and Field Operations" href="https://mail.google.com/mail/?view=cm&fs=1&to=engr.saeedzaman88%40gmail.com&su=Service%20Inquiry%20-%20ITS%20and%20Field%20Operations&body=Hi%20Saeed%2C%20I%20need%20help%20with%20ITS%20and%20Field%20Operations." target="_blank" rel="noopener"><span>Request
+          this service</span><span class="sv2-a" aria-hidden="true">&rarr;</span></a>
+        </li>
+        <li class="sv2-i" style="--c:#009E73">
+          <span class="sv2-n" aria-hidden="true">03</span>
+          <div class="sv2-b">
+            <h3>Automation Services</h3>
+            <p class="sv2-d">Repeatable tasks automated, from spreadsheets to workflows to scheduled jobs.</p>
+            <ul class="sv2-c">
+              <li>
+                Excel VBA automation, including a school management system
+              </li>
+              <li>
+                Excel-to-dashboard HTML tool
+              </li>
+              <li>
+                Custom scripts that replace manual data tasks
+              </li>
+              <li>
+                Workflow automation for reports, checklists and logs
+              </li>
+              <li>
+                Document generation and templating with LaTeX, Word and Excel
+              </li>
+            </ul>
+          </div>
+          <a class="sv2-go svc-cta" data-svc="Automation Services" href="https://mail.google.com/mail/?view=cm&fs=1&to=engr.saeedzaman88%40gmail.com&su=Service%20Inquiry%20-%20Automation%20Services&body=Hi%20Saeed%2C%20I%20need%20help%20with%20Automation%20Services." target="_blank" rel="noopener"><span>Request
+          this service</span><span class="sv2-a" aria-hidden="true">&rarr;</span></a>
+        </li>
+        <li class="sv2-i" style="--c:#D55E00">
+          <span class="sv2-n" aria-hidden="true">04</span>
+          <div class="sv2-b">
+            <h3>Data Analytics and Visualization</h3>
+            <p class="sv2-d">Operational data turned into decision-ready dashboards and insights.</p>
+            <ul class="sv2-c">
+              <li>
+                Power BI dashboards for operational KPIs and attendance
+              </li>
+              <li>
+                Advanced Excel reporting and VBA data tools
+              </li>
+              <li>
+                KPI monitoring and trend analysis
+              </li>
+              <li>
+                Geospatial work: KMZ routes, line files, distance calculations
+              </li>
+              <li>
+                Data preparation and structuring for reporting
+              </li>
+            </ul>
+          </div>
+          <a class="sv2-go svc-cta" data-svc="Data Analytics and Visualization" href="https://mail.google.com/mail/?view=cm&fs=1&to=engr.saeedzaman88%40gmail.com&su=Service%20Inquiry%20-%20Data%20Analytics%20and%20Visualization&body=Hi%20Saeed%2C%20I%20need%20help%20with%20Data%20Analytics%20and%20Visualization." target="_blank" rel="noopener"><span>Request
+          this service</span><span class="sv2-a" aria-hidden="true">&rarr;</span></a>
+        </li>
+        <li class="sv2-i" style="--c:#CC79A7">
+          <span class="sv2-n" aria-hidden="true">05</span>
+          <div class="sv2-b">
+            <h3>Documentation and Technical Writing</h3>
+            <p class="sv2-d">Clear technical documentation your team will actually use.</p>
+            <ul class="sv2-c">
+              <li>
+                System flow documentation for AFC and ITS
+              </li>
+              <li>
+                SOPs and training manuals for portals and devices
+              </li>
+              <li>
+                Commissioning records and inspection checklists
+              </li>
+              <li>
+                LaTeX formatting with Overleaf and TeXmaker
+              </li>
+            </ul>
+          </div>
+          <a class="sv2-go svc-cta" data-svc="Documentation and Technical Writing" href="https://mail.google.com/mail/?view=cm&fs=1&to=engr.saeedzaman88%40gmail.com&su=Service%20Inquiry%20-%20Documentation%20and%20Technical%20Writing&body=Hi%20Saeed%2C%20I%20need%20help%20with%20Documentation%20and%20Technical%20Writing." target="_blank" rel="noopener"><span>Request
+          this service</span><span class="sv2-a" aria-hidden="true">&rarr;</span></a>
+        </li>
+        <li class="sv2-i" style="--c:#0072B2">
+          <span class="sv2-n" aria-hidden="true">06</span>
+          <div class="sv2-b">
+            <h3>Remote Technical Support</h3>
+            <p class="sv2-d">Remote troubleshooting and coordination for transit projects, anywhere.</p>
+            <ul class="sv2-c">
+              <li>
+                Remote system flow validation for the Masar project, KSA
+              </li>
+              <li>
+                Vendor, operator and development team coordination on live issues
+              </li>
+              <li>
+                Remote fault diagnosis and incident escalation
+              </li>
+              <li>
+                Coordination over WhatsApp and email during your operating hours
+              </li>
+            </ul>
+          </div>
+          <a class="sv2-go svc-cta" data-svc="Remote Technical Support" href="https://mail.google.com/mail/?view=cm&fs=1&to=engr.saeedzaman88%40gmail.com&su=Service%20Inquiry%20-%20Remote%20Technical%20Support&body=Hi%20Saeed%2C%20I%20need%20help%20with%20Remote%20Technical%20Support." target="_blank" rel="noopener"><span>Request
+          this service</span><span class="sv2-a" aria-hidden="true">&rarr;</span></a>
+        </li>
+      </ol>
+    </section>
+  <!-- ===== PROJECTS AND RESEARCH ===== -->
+    <section class="w" id="projects">
+      <p class="lbl">Projects</p>
+      <h2>Projects and research</h2>
+      <div class="g">
+        <article class="cd" style="border-top-color:#009E73">
+          <div class="bs">
+            <span class="bd" style="background:#009E73;color:#14181F">D</span>
+          </div>
+          <h3>IoV-Enabled Real-Time Accident Detection and Localization System</h3>
+          <p class="sb">Final year project</p>
+          <ul>
+            <li>
+              An IoT system for real-time accident detection and localization that supports faster emergency response.
+            </li>
+            <li>
+              Tools: C++, Arduino IDE, IoT, Proteus
+            </li>
+          </ul>
+        </article>
+        <article class="cd" style="border-top-color:#009E73">
+          <div class="bs">
+            <span class="bd" style="background:#009E73;color:#14181F">D</span>
+          </div>
+          <h3>Visitor Counting and Automatic Lighting Control</h3>
+          <p class="sb">2023</p>
+          <ul>
+            <li>
+              An IoT system that uses sensors to adjust lighting based on occupancy and reduce energy use.
+            </li>
+            <li>
+              Tools: C++, Arduino IDE, IoT, Proteus
+            </li>
+          </ul>
+        </article>
+        <article class="cd" style="border-top-color:#009E73">
+          <div class="bs">
+            <span class="bd" style="background:#009E73;color:#14181F">D</span>
+            <span class="bd" style="background:#D55E00;color:#14181F">E</span>
+          </div>
+          <h3>School Management System</h3>
+          <p class="sb">2023</p>
+          <ul>
+            <li>
+              Manages student information, class schedules, attendance, grades and fee tracking inside an easy Excel
+              interface, with built-in analysis, visualizations and reports.
+            </li>
+            <li>
+              Tools: Excel, PowerPoint, Excel VBA
+            </li>
+          </ul>
+        </article>
+      </div>
+      <div class="cd" style="margin-top:20px;border-top-color:#009E73">
+        <div class="bs">
+          <span class="bd" style="background:#009E73;color:#14181F">D</span>
+          <span class="bd" style="background:#E69F00;color:#14181F">C</span>
+        </div>
+        <h3>Publication</h3>
+        <p class="sb">IoV-Enabled Real-Time Accident Detection and Localization System for Enhanced Emergency Response</p>
+        <ul>
+          <li>
+            Designed an IoV-based system for real-time accident detection and localization to support faster emergency
+            response.
+          </li>
+          <li>
+            Applied ITS concepts including sensor integration, data communication and event detection.
+          </li>
+        </ul>
+        <a class="btn o" href="https://thesesjournal.com/index.php/1/article/view/1542">Read the paper</a>
+      </div>
+    </section>
+  <!-- ===== CERTIFICATES ===== -->
+    <section class="w" id="certificates">
+      <p class="lbl">Certificates</p>
+      <h2>Certificates</h2>
+      <div class="g2">
+        <div class="cd" style="border-top-color:#D55E00">
+          <h3 style="margin-top:0">Data Analysis and Visualization with Power BI</h3>
+          <p class="sb" style="margin:0">Microsoft, September 2024</p>
+        </div>
+        <div class="cd" style="border-top-color:#CC79A7">
+          <h3 style="margin-top:0">Computer Networking</h3>
+          <p class="sb" style="margin:0">Illinois Tech, September 2024</p>
+        </div>
+      </div>
+    </section>
+  <!-- ===== CONTACT ===== -->
+    <section class="w" id="contact" style="padding-bottom:72px">
+      <p class="lbl">Contact</p>
+      <h2>Let's build safer, smarter transit</h2>
+      <p class="lead">Open to AFC, ITS and transit-technology roles in Pakistan and internationally, including Gulf
+      transit contractors. Email is the fastest route, and WhatsApp works for quick questions.</p>
+      <div class="g">
+        <a class="cd" style="text-decoration:none;border-top-color:#0072B2" href="https://mail.google.com/mail/?view=cm&fs=1&to=engr.saeedzaman88%40gmail.com" target="_blank" rel="noopener">
+          <p class="sb" style="margin:0">Email</p>
+          <h3 style="margin:0;font-size:18px;word-break:break-all">engr.saeedzaman88@gmail.com</h3>
+        </a>
+        <a class="cd" style="text-decoration:none;border-top-color:#009E73" href="https://wa.me/923149960179">
+          <p class="sb" style="margin:0">WhatsApp</p>
+          <h3 style="margin:0;font-size:18px">+92 314 9960179</h3>
+        </a>
+        <a class="cd" style="text-decoration:none;border-top-color:#D55E00" href="https://linkedin.com/in/saeedzaman88">
+          <p class="sb" style="margin:0">LinkedIn</p>
+          <h3 style="margin:0;font-size:18px">linkedin.com/in/saeedzaman88</h3>
+        </a>
+      </div>
+      <p style="margin:24px 0 0;color:#4A5260">Based in Swabi, Pakistan.</p>
+    </section>
+  </main>
+  <!-- ===== FOOTER ===== -->
+  <footer style="border-top:2px solid #14181F;padding:24px;text-align:center;font-size:14px;color:#4A5260">
+    Saeed Zaman, AFC and ITS Engineer
+  </footer>
+</div>
+  <!-- Service request dialog: opened by the "Start a conversation" links in Services (script.js) -->
+  <dialog class="svc-dlg" id="svcDialog" aria-labelledby="svcName">
+    <form class="svc-form" id="svcForm" novalidate>
+      <p class="lbl">Service request</p>
+      <h3 id="svcName"></h3>
+      <label class="svc-fl" for="svcMsg">Your message</label>
+      <textarea id="svcMsg" rows="4" spellcheck="true"></textarea>
+      <p class="svc-err" id="svcErr" role="alert" hidden></p>
+      <div class="svc-row">
+        <button type="submit" class="btn" data-send="wa">Send on WhatsApp</button>
+        <button type="submit" class="btn" data-send="gmail">Open in Gmail</button>
+      </div>
+      <div class="svc-row2">
+        <button type="button" class="svc-link" id="svcCopy">Copy the text</button>
+        <button type="button" class="svc-link" id="svcClose">Close</button>
+      </div>
+      <p class="svc-note" id="svcNote"></p>
+    </form>
+  </dialog>
+
+  <!-- Nav toggle, service dialog and network map interactions -->
+  <script src="script.js"></script>
+</body>
+</html>
