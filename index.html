@@ -524,81 +524,103 @@
     </section>
   <!-- ===== CASE STUDIES ===== -->
     <section class="w" id="case-studies">
-      <p class="lbl">Case studies</p>
+      <p class="lbl">Before and after</p>
       <h2>Case studies</h2>
-      <p class="lead">Real problems from the BRT Peshawar network, and how I solved them.</p>
-      <div class="g">
-        <article class="cd" style="border-top-color:#0072B2">
-          <h3 style="margin-top:0">Ending "Price Not Set" on bus validators</h3>
-          <dl class="cs">
-            <div class="cs-r">
-              <dt>Problem</dt>
-              <dd>When a card tapped a bus validator and could not be priced, it was blocked. The passenger had to tap in
-              or out with a penalty at a station validator before the card worked again.</dd>
+      <p class="lead">Real problems from the BRT Peshawar network, and how I solved them. Each case shows what broke
+      and why it broke, then the fix and what the system got.</p>
+      <div class="cs">
+        <article class="cs-i" style="--c:#0072B2">
+          <header class="cs-hd">
+            <span class="cs-n" aria-hidden="true">01</span>
+            <h3>Ending "Price Not Set" on bus validators</h3>
+          </header>
+          <div class="cs-bd">
+            <div class="cs-col cs-col--b">
+              <p class="cs-tag">Before</p>
+              <div class="cs-blk">
+                <h4 class="cs-lbl">Problem</h4>
+                <p>When a card tapped a bus validator and could not be priced, it was blocked. The passenger had to tap in or out with a penalty at a station validator before the card worked again.</p>
+              </div>
+              <div class="cs-blk">
+                <h4 class="cs-lbl">Cause</h4>
+                <p>The fare table covered 31 main stations<!-- CONFIRM: number of stations -->, and one station point served both the forward and backward directions. Corridor buses were fine, but feeder route validators got stuck at stations where the backward direction had no entry.</p>
+              </div>
             </div>
-            <div class="cs-r">
-              <dt>Cause</dt>
-              <dd>The fare table covered 31 main stations <!-- CONFIRM: number of stations -->, and one station point
-              served both the forward and backward directions. Corridor buses were fine, but feeder route validators
-              got stuck at stations where the backward direction had no entry.</dd>
+            <div class="cs-col cs-col--a">
+              <span class="cs-arrow" aria-hidden="true">&rarr;</span>
+              <p class="cs-tag">After</p>
+              <div class="cs-blk">
+                <h4 class="cs-lbl">Fix</h4>
+                <p>I copied the stop and defined it as a separate backward-direction stop in the fare table.</p>
+              </div>
+              <div class="cs-blk cs-blk--res">
+                <h4 class="cs-lbl">Result</h4>
+                <p>Almost two years without Price Not Set on the validators.</p>
+              </div>
             </div>
-            <div class="cs-r">
-              <dt>Fix</dt>
-              <dd>I copied the stop and defined it as a separate backward-direction stop in the fare table.</dd>
-            </div>
-            <div class="cs-r">
-              <dt>Result</dt>
-              <dd>Almost two years without Price Not Set on the validators.</dd>
-            </div>
-          </dl>
+          </div>
         </article>
-        <article class="cd" style="border-top-color:#E69F00">
-          <h3 style="margin-top:0">A flat fare on a system built for distance-based fares</h3>
-          <dl class="cs">
-            <div class="cs-r">
-              <dt>Problem</dt>
-              <dd>The client asked for a flat fare on Express buses, but the system only supports distance-based
-              fares.</dd>
+        <article class="cs-i" style="--c:#E69F00">
+          <header class="cs-hd">
+            <span class="cs-n" aria-hidden="true">02</span>
+            <h3>A flat fare on a system built for distance-based fares</h3>
+          </header>
+          <div class="cs-bd">
+            <div class="cs-col cs-col--b">
+              <p class="cs-tag">Before</p>
+              <div class="cs-blk">
+                <h4 class="cs-lbl">Problem</h4>
+                <p>The client asked for a flat fare on Express buses, but the system only supports distance-based fares.</p>
+              </div>
+              <div class="cs-blk">
+                <h4 class="cs-lbl">Cause</h4>
+                <p>Some stops are shared between the regular stop route and the express route, so a simple change was not possible, and adding the route as a flat fare from the backend was not an option.</p>
+              </div>
             </div>
-            <div class="cs-r">
-              <dt>Cause</dt>
-              <dd>Some stops are shared between the regular stop route and the express route, so a simple change was not
-              possible, and adding the route as a flat fare from the backend was not an option.</dd>
+            <div class="cs-col cs-col--a">
+              <span class="cs-arrow" aria-hidden="true">&rarr;</span>
+              <p class="cs-tag">After</p>
+              <div class="cs-blk">
+                <h4 class="cs-lbl">Fix</h4>
+                <p>I redefined those stops for the express route in the fare table and set the distance equal to the flat fare for all stops.</p>
+              </div>
+              <div class="cs-blk cs-blk--res">
+                <h4 class="cs-lbl">Result</h4>
+                <p>The flat fare has run from the fare table for almost two years.</p>
+              </div>
             </div>
-            <div class="cs-r">
-              <dt>Fix</dt>
-              <dd>I redefined those stops for the express route in the fare table and set the distance equal to the flat
-              fare for all stops.</dd>
-            </div>
-            <div class="cs-r">
-              <dt>Result</dt>
-              <dd>The flat fare has run from the fare table for almost two years.</dd>
-            </div>
-          </dl>
+          </div>
         </article>
-        <article class="cd" style="border-top-color:#009E73">
-          <h3 style="margin-top:0">Building a distance-based fare matrix for a route</h3>
-          <dl class="cs">
-            <div class="cs-r">
-              <dt>Problem</dt>
-              <dd>Fares depend on correct distances between every pair of stops, and a new route has to connect to the
-              existing network.</dd>
+        <article class="cs-i" style="--c:#009E73">
+          <header class="cs-hd">
+            <span class="cs-n" aria-hidden="true">03</span>
+            <h3>Building a distance-based fare matrix for a route</h3>
+          </header>
+          <div class="cs-bd">
+            <div class="cs-col cs-col--b">
+              <p class="cs-tag">Before</p>
+              <div class="cs-blk">
+                <h4 class="cs-lbl">Problem</h4>
+                <p>Fares depend on correct distances between every pair of stops, and a new route has to connect to the existing network.</p>
+              </div>
+              <div class="cs-blk">
+                <h4 class="cs-lbl">Cause</h4>
+                <p>Road distances differ by direction, and many stops are shared between routes.</p>
+              </div>
             </div>
-            <div class="cs-r">
-              <dt>Cause</dt>
-              <dd>Road distances differ by direction, and many stops are shared between routes.</dd>
+            <div class="cs-col cs-col--a">
+              <span class="cs-arrow" aria-hidden="true">&rarr;</span>
+              <p class="cs-tag">After</p>
+              <div class="cs-blk">
+                <h4 class="cs-lbl">Fix</h4>
+                <p>Field teams collect stop coordinates, the route is mapped in KMZ for each direction, and distances are measured on the road with a measuring wheel. I average the forward and backward readings, calculate cumulative distances, and connect the route to the network. Shared stops use the shortest distance.</p>
+              </div>
+              <div class="cs-blk cs-blk--res">
+                <h4 class="cs-lbl">Result</h4>
+                <p>Fares calculated from measured distances rather than estimates.</p>
+              </div>
             </div>
-            <div class="cs-r">
-              <dt>Fix</dt>
-              <dd>Field teams collect stop coordinates, the route is mapped in KMZ for each direction, and distances are
-              measured on the road with a measuring wheel. I average the forward and backward readings, calculate
-              cumulative distances, and connect the route to the network. Shared stops use the shortest distance.</dd>
-            </div>
-            <div class="cs-r">
-              <dt>Result</dt>
-              <dd>Fares calculated from measured distances rather than estimates.</dd>
-            </div>
-          </dl>
+          </div>
         </article>
       </div>
     </section>

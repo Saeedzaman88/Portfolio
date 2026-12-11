@@ -885,35 +885,185 @@ h2 {
   color:#4A5260;
 }
 
-/* ===== CASE STUDIES (labelled rows inside a card) ===== */
+/* ===== CASE STUDIES (before and after panels) ===== */
 .cs {
-  margin:14px 0 0;
+  display:grid;
+  gap:22px;
 }
 
-.cs-r {
-  border-top:2px solid #14181F;
-  padding-top:10px;
-  margin-top:12px;
+.cs-i {
+  border:2px solid #14181F;
+  border-top:6px solid var(--c,#14181F);
+  background:#fff;
 }
 
-.cs-r:first-child {
-  border-top:0;
-  padding-top:0;
-  margin-top:0;
+.cs-hd {
+  display:flex;
+  align-items:baseline;
+  gap:16px;
+  padding:16px 24px 18px;
+  border-bottom:2px solid #14181F;
 }
 
-.cs dt {
-  font-size:12px;
+.cs-n {
+  flex:0 0 auto;
+  font-family:"Space Grotesk",sans-serif;
   font-weight:700;
-  letter-spacing:.08em;
+  font-size:26px;
+  line-height:1;
+  color:var(--c,#14181F);
+}
+
+.cs-hd h3 {
+  margin:0;
+  font-size:21px;
+  line-height:1.3;
+}
+
+.cs-bd {
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+}
+
+.cs-col {
+  min-width:0;
+  padding:22px 24px 26px;
+}
+
+.cs-col--b {
+  background:#F6F4EE;
+}
+
+.cs-col--a {
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  border-left:2px solid #14181F;
+}
+
+.cs-tag {
+  display:inline-block;
+  margin:0 0 18px;
+  padding:5px 10px 4px;
+  background:#14181F;
+  color:#fff;
+  font-family:"Space Grotesk",sans-serif;
+  font-weight:700;
+  font-size:10.5px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  line-height:1;
+}
+
+.cs-col--a .cs-tag {
+  align-self:flex-start;
+  background:var(--c,#14181F);
+}
+
+.cs-blk + .cs-blk {
+  margin-top:20px;
+}
+
+.cs-lbl {
+  margin:0 0 6px;
+  font-family:"Space Grotesk",sans-serif;
+  font-weight:700;
+  font-size:11px;
+  letter-spacing:.1em;
   text-transform:uppercase;
   color:#4A5260;
 }
 
-.cs dd {
-  margin:4px 0 0;
-  font-size:15px;
+.cs-blk p {
+  margin:0;
+  font-size:14.5px;
   line-height:1.55;
+}
+
+.cs-blk.cs-blk--res {
+  margin-top:auto;
+  padding:14px 16px;
+  background:#14181F;
+  border-left:6px solid var(--c,#14181F);
+}
+
+.cs-blk--res .cs-lbl {
+  color:#fff;
+  opacity:.65;
+}
+
+.cs-blk--res p {
+  color:#fff;
+  font-family:"Space Grotesk",sans-serif;
+  font-weight:700;
+  font-size:16px;
+  line-height:1.4;
+}
+
+.cs-arrow {
+  position:absolute;
+  left:-1px;
+  top:50%;
+  z-index:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  border:3px solid #fff;
+  background:#14181F;
+  color:#fff;
+  font-size:16px;
+  line-height:1;
+  transform:translate(-50%,-50%);
+}
+
+@media(max-width:860px) {
+  .cs {
+    gap:18px;
+  }
+
+  .cs-hd {
+    gap:12px;
+    padding:14px 16px 16px;
+  }
+
+  .cs-n {
+    font-size:22px;
+  }
+
+  .cs-hd h3 {
+    font-size:18px;
+  }
+
+  .cs-bd {
+    grid-template-columns:minmax(0,1fr);
+  }
+
+  .cs-col {
+    padding:18px 16px 22px;
+  }
+
+  .cs-col--a {
+    border-left:0;
+    border-top:2px solid #14181F;
+  }
+
+  .cs-tag {
+    margin-bottom:14px;
+  }
+
+  .cs-blk p {
+    font-size:15px;
+  }
+
+  .cs-arrow {
+    left:50%;
+    top:0;
+    transform:translate(-50%,-50%) rotate(90deg);
+  }
 }
 
 /* ===== SERVICES (numbered index) ===== */
