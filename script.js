@@ -400,3 +400,48 @@
     if (isOn()) { hide(); }
   }, true);
 })();
+
+
+/* ============================================================================
+   4. MOTION
+   Cards and rows fade up as they enter the viewport, and the five map lines
+   draw themselves once on first paint. Nothing runs when the visitor asks for
+   reduced motion, and the reveal classes are removed after use so hover
+   effects stay clean.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  if (!('IntersectionObserver' in window)) { return; }
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { return; }
+
+  var sel = '.cs-i, .pj, .sys-i, .tl-row, .sv2-i, .g > .cd, .g2 > .cd';
+  var nodes = document.querySelectorAll(sel);
+  if (!nodes.length) { return; }
+
+  var io = new IntersectionObserver(function (entries) {
+    for (var i = 0; i < entries.length; i++) {
+      var e = entries[i];
+      if (!e.isIntersecting) { continue; }
+      var el = e.target;
+      io.unobserve(el);
+      el.classList.add('in');
+      setTimeout(function (node) {
+        return function () {
+          node.classList.remove('rv', 'in');
+          node.style.transitionDelay = '';
+          node.style.willChange = '';
+        };
+      }(el), 1200);
+    }
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+
+  for (var i = 0; i < nodes.length; i++) {
+    var el = nodes[i];
+    el.classList.add('rv');
+    var group = el.parentNode ? el.parentNode.children : null;
+    var index = group ? Array.prototype.indexOf.call(group, el) : 0;
+    if (index > 0) { el.style.transitionDelay = Math.min(index * 70, 280) + 'ms'; }
+    io.observe(el);
+  }
+})();
