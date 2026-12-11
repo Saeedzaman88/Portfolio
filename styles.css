@@ -885,6 +885,37 @@ h2 {
   color:#4A5260;
 }
 
+/* ===== CASE STUDIES (labelled rows inside a card) ===== */
+.cs {
+  margin:14px 0 0;
+}
+
+.cs-r {
+  border-top:2px solid #14181F;
+  padding-top:10px;
+  margin-top:12px;
+}
+
+.cs-r:first-child {
+  border-top:0;
+  padding-top:0;
+  margin-top:0;
+}
+
+.cs dt {
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:#4A5260;
+}
+
+.cs dd {
+  margin:4px 0 0;
+  font-size:15px;
+  line-height:1.55;
+}
+
 /* ===== SERVICES (numbered index) ===== */
 .sv2-hd {
   display:grid;
@@ -1026,6 +1057,41 @@ h2 {
 
 .sv2-a {
   transition:transform .16s ease;
+}
+
+/* ===== ALSO OFFERED (smaller service group) ===== */
+.sv2-alt {
+  margin-top:44px;
+}
+
+.sv2-alt > h3 {
+  font-size:22px;
+  margin:0 0 18px;
+}
+
+.sv2-alt .cd .btn {
+  margin-top:auto;
+}
+
+.sv2-alt .sv2-c {
+  grid-template-columns:minmax(0,1fr);
+}
+
+.sv2-demo {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  margin-top:8px;
+  font-weight:600;
+  font-size:14px;
+  color:#14181F;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+
+.sv2-demo:focus-visible {
+  outline:3px solid #0072B2;
+  outline-offset:3px;
 }
 
 .sv2-go:hover .sv2-a {
