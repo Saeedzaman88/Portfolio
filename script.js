@@ -279,9 +279,6 @@
       if (target) {
         var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         target.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
-        if (window.history && window.history.replaceState) {
-          window.history.replaceState(null, '', link);
-        }
         return;
       }
     }
@@ -362,17 +359,14 @@
       var isMobile = !!mobile && window.getComputedStyle(mobile).display !== 'none';
       var target = root.querySelector(isMobile ? '.vr-line[data-nw-line="' + line + '"]'
                                               : '.nw-line[data-nw-line="' + line + '"]');
-      if (target) {
-        var r = target.getBoundingClientRect();
-        var offScreen = isMobile || r.top < 72 || r.bottom > window.innerHeight - 8;
-        if (offScreen) {
-          var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-          target.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: isMobile ? 'start' : 'center' });
+              if (target) {
+          var r = target.getBoundingClientRect();
+          var offScreen = isMobile || r.top < 72 || r.bottom > window.innerHeight - 8;
+          if (offScreen) {
+            var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            target.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: isMobile ? 'start' : 'center' });
+          }
         }
-        if (window.history && window.history.replaceState) {
-          window.history.replaceState(null, '', '#line-' + line.toLowerCase());
-        }
-      }
       pin(line);
       return;
     }
@@ -443,5 +437,52 @@
     var index = group ? Array.prototype.indexOf.call(group, el) : 0;
     if (index > 0) { el.style.transitionDelay = Math.min(index * 70, 280) + 'ms'; }
     io.observe(el);
+  }
+})();
+
+
+/* ============================================================================
+   5. IN-PAGE LINKS
+   Menu and footer links scroll to their section without writing the section
+   name into the URL. A shared or reloaded page then always opens at the hero.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  function calm() {
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+
+  function closeMenu() {
+    var n = document.getElementById('siteNav'), b = document.getElementById('navBtn');
+    if (!n || !n.classList.contains('is-open') || !b) { return; }
+    n.classList.remove('is-open');
+    b.setAttribute('aria-expanded', 'false');
+    b.setAttribute('aria-label', 'Open navigation menu');
+  }
+
+  document.addEventListener('click', function (e) {
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) { return; }
+    var t = e.target;
+    if (!t || !t.closest) { return; }
+    var a = t.closest('a[href^="#"]');
+    if (!a) { return; }
+    var href = a.getAttribute('href');
+    if (!href || href === '#') { return; }
+
+    var target = document.getElementById(href.slice(1));
+    if (!target) { return; }
+
+    e.preventDefault();
+    closeMenu();
+    target.scrollIntoView({ behavior: calm() ? 'auto' : 'smooth', block: 'start' });
+  }, false);
+
+  /* A reload must open at the top, not at the last scroll position. */
+  if (window.history && 'scrollRestoration' in window.history) {
+    window.history.scrollRestoration = 'manual';
+  }
+  if (!window.location.hash) {
+    window.scrollTo(0, 0);
   }
 })();
